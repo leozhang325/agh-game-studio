@@ -1,0 +1,28 @@
+{
+  "name": "@leozhang325/game-studio",
+  "version": "0.1.0",
+  "description": "Small 2D/3D game studio tools for Agnes Harness: create, build, playtest, export, and share games in a workspace.",
+  "type": "module",
+  "main": "./index.mjs",
+  "exports": "./index.mjs",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.0.0",
+    "agh": ">=0.1.0 <0.2.0"
+  },
+  "agnes": {
+    "plugins": [
+      {
+        "name": "@zseven-w/agh-game-studio",
+        "export": "main",
+        "apiRange": "^5.0.0",
+        "inject": [
+          "tools"
+        ]
+      }
+    ],
+    "provides": [
+      "tool"
+    ]
+  }
+}
